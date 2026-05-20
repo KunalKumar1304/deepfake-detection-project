@@ -1,0 +1,61 @@
+2026-05-19 13:43:41,214 [INFO] Device: cuda
+2026-05-19 13:43:41,547 [INFO] Loading pretrained weights from Hugging Face hub (timm/efficientnet_b0.ra_in1k)
+2026-05-19 13:43:42,392 [INFO] HTTP Request: HEAD https://huggingface.co/timm/efficientnet_b0.ra_in1k/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-05-19 13:43:44,175 [INFO] HTTP Request: GET https://huggingface.co/api/models/timm/efficientnet_b0.ra_in1k/xet-read-token/1b5383e5f79cc0f7fc067e372f8f26a5fa73f26a "HTTP/1.1 200 OK"
+2026-05-19 13:43:51,891 [INFO] [timm/efficientnet_b0.ra_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2026-05-19 13:43:52,109 [INFO] Model: EfficientNetLSTM | 7,290,238 params
+2026-05-19 13:43:52,115 [INFO] 
+Epoch 1/20
+2026-05-19 13:45:53,164 [INFO]   Train loss=0.7057 acc=0.4986 auc=0.5017
+2026-05-19 13:45:53,165 [INFO]   Val   loss=0.6886  acc=0.5700  auc=0.5587  lr=5.05e-05
+2026-05-19 13:45:53,299 [INFO] 
+Epoch 2/20
+2026-05-19 13:47:56,842 [INFO]   Train loss=0.6154 acc=0.6550 auc=0.7381
+2026-05-19 13:47:56,842 [INFO]   Val   loss=0.3689  acc=0.8967  auc=0.9612  lr=1.00e-04
+2026-05-19 13:47:57,050 [INFO] 
+Epoch 3/20
+2026-05-19 13:50:09,633 [INFO]   Train loss=0.3864 acc=0.8886 auc=0.9525
+2026-05-19 13:50:09,633 [INFO]   Val   loss=0.4072  acc=0.8867  auc=0.9902  lr=9.92e-05
+2026-05-19 13:50:09,842 [INFO] 
+Epoch 4/20
+2026-05-19 13:52:21,799 [INFO]   Train loss=0.3290 acc=0.9257 auc=0.9714
+2026-05-19 13:52:21,799 [INFO]   Val   loss=0.2539  acc=0.9667  auc=0.9940  lr=9.70e-05
+2026-05-19 13:52:21,938 [INFO] 
+Epoch 5/20
+2026-05-19 13:54:09,163 [INFO]   Train loss=0.2855 acc=0.9543 auc=0.9843
+2026-05-19 13:54:09,164 [INFO]   Val   loss=0.2273  acc=0.9867  auc=0.9920  lr=9.34e-05
+2026-05-19 13:54:09,165 [INFO] 
+Epoch 6/20
+2026-05-19 13:55:56,332 [INFO]   Train loss=0.3004 acc=0.9450 auc=0.9780
+2026-05-19 13:55:56,333 [INFO]   Val   loss=0.2785  acc=0.9567  auc=0.9959  lr=8.84e-05
+2026-05-19 13:55:56,464 [INFO] 
+Epoch 7/20
+2026-05-19 13:57:43,986 [INFO]   Train loss=0.2491 acc=0.9743 auc=0.9940
+2026-05-19 13:57:43,986 [INFO]   Val   loss=0.2466  acc=0.9733  auc=0.9969  lr=8.23e-05
+2026-05-19 13:57:44,119 [INFO] 
+Epoch 8/20
+2026-05-19 13:59:31,301 [INFO]   Train loss=0.2523 acc=0.9736 auc=0.9912
+2026-05-19 13:59:31,301 [INFO]   Val   loss=0.2265  acc=0.9833  auc=0.9993  lr=7.52e-05
+2026-05-19 13:59:31,438 [INFO] 
+Epoch 9/20
+2026-05-19 14:01:18,809 [INFO]   Train loss=0.2216 acc=0.9879 auc=0.9976
+2026-05-19 14:01:18,809 [INFO]   Val   loss=0.2103  acc=0.9933  auc=0.9948  lr=6.74e-05
+2026-05-19 14:01:18,810 [INFO] 
+Epoch 10/20
+2026-05-19 14:03:05,816 [INFO]   Train loss=0.2412 acc=0.9800 auc=0.9920
+2026-05-19 14:03:05,816 [INFO]   Val   loss=0.2211  acc=0.9900  auc=0.9983  lr=5.91e-05
+2026-05-19 14:03:05,817 [INFO] 
+Epoch 11/20
+2026-05-19 14:04:51,738 [INFO]   Train loss=0.2252 acc=0.9871 auc=0.9962
+2026-05-19 14:04:51,738 [INFO]   Val   loss=0.2279  acc=0.9833  auc=0.9932  lr=5.05e-05
+2026-05-19 14:04:51,740 [INFO] 
+Epoch 12/20
+2026-05-19 14:06:36,306 [INFO]   Train loss=0.2234 acc=0.9886 auc=0.9975
+2026-05-19 14:06:36,307 [INFO]   Val   loss=0.2571  acc=0.9767  auc=0.9985  lr=4.19e-05
+2026-05-19 14:06:36,308 [INFO] 
+Epoch 13/20
+2026-05-19 14:08:20,911 [INFO]   Train loss=0.2156 acc=0.9914 auc=0.9989
+2026-05-19 14:08:20,912 [INFO]   Val   loss=0.2190  acc=0.9900  auc=0.9932  lr=3.36e-05
+2026-05-19 14:08:20,917 [INFO] 
+Training done. Best val_auc: 0.9993
+2026-05-19 14:08:20,917 [INFO] Checkpoint: models/checkpoints\best_model.pth
