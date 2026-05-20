@@ -1,0 +1,24 @@
+# ==========================================================
+# MASTER CONFIGURATION: efficientnet_config.yaml
+# ==========================================================
+
+data:
+  image_size: 224
+
+model:
+  name: "EfficientNetLSTM"
+  backbone: "efficientnet_b0"
+  pretrained: true
+  num_classes: 2
+  frames_per_video: 20
+  dropout: 0.5
+  
+  # ✅ STRUCTURED: This solves the 'KeyError: lstm'
+  lstm:
+    hidden_size: 256
+    num_layers: 1
+    bidirectional: true
+    dropout: 0.3
+
+hardware:
+  device: "cuda"
